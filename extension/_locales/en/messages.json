@@ -1,0 +1,25 @@
+{
+  "extName": { "message": "It works! – Block sites, check they're reachable" },
+  "extDescription": { "message": "Shows a plain \"It works!\" page instead of sites you choose, such as *.baidu.com, but only when their server really answers." },
+  "actionTitle": { "message": "It works! – Edit sites" },
+  "optionsIntro": { "message": "Sites on this list show only \"It works!\" when they can be reached.\nWhen they can't, you see Chrome's usual error page." },
+  "hostLabel": { "message": "Site" },
+  "hostHint": { "message": "www.example.com matches only that host.\n*.example.com matches example.com and all its subdomains." },
+  "add": { "message": "Add" },
+  "remove": { "message": "Remove" },
+  "grant": { "message": "Allow" },
+  "needsAccess": { "message": "Needs site access" },
+  "empty": { "message": "No sites yet." },
+  "suggested": { "message": "Suggested" },
+  "invalidHost": { "message": "Enter a domain such as www.example.com or *.example.com." },
+  "accessDenied": {
+    "message": "$HOST$ was not added because Chrome needs your permission to change that site.",
+    "placeholders": { "host": { "content": "$1" } }
+  },
+  "checking": { "message": "Checking…" },
+  "unreachable": { "message": "Can't be reached" },
+  "unreachableDetail": {
+    "message": "$HOST$ was loaded from the browser's cache, but its server didn't respond.",
+    "placeholders": { "host": { "content": "$1" } }
+  }
+}

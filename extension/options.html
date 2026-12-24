@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>It works!</title>
+    <link rel="icon" href="icons/32.png">
+    <link rel="stylesheet" href="options.css">
+    <script type="module" src="options.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>It works!</h1>
+      <p data-i18n="optionsIntro"></p>
+
+      <form id="form" novalidate>
+        <label for="host" data-i18n="hostLabel"></label>
+        <div class="row">
+          <input id="host" type="text" placeholder="*.example.com" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="error hint" autofocus>
+          <button type="submit" data-i18n="add"></button>
+        </div>
+        <p id="error" role="alert"></p>
+        <p id="hint" data-i18n="hostHint"></p>
+      </form>
+
+      <ul id="list"></ul>
+      <p id="empty" data-i18n="empty" hidden></p>
+
+      <section id="suggested" hidden>
+        <h2 data-i18n="suggested"></h2>
+        <ul id="suggestions"></ul>
+      </section>
+    </main>
+  </body>
+</html>
